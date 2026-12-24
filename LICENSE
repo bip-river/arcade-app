@@ -1,0 +1,22 @@
+Copyright (c) 2026 bip-river. All rights reserved.
+
+This is published so the games can be played in a browser. No license is granted
+to copy, modify, distribute, sublicense or sell any part of it, in whole or
+in part, without written permission from the copyright holder.
+
+Exceptions: material by others keeps its own license.
+- The typefaces Libre Caslon Text and IM Fell English (assets/fonts/) are under
+  the SIL Open Font License 1.1; see assets/fonts/OFL.txt.
+- The instrument recordings (audio/) come from Versilian Studios' VSCO 2
+  Community Edition and VCSL, released under Creative Commons 0 (public
+  domain).
+- The choir recordings (audio/choir*) are singers of VocalSet by J. Wilkins,
+  P. Seetharaman, A. Wahl and B. Pardo (2018),
+  https://doi.org/10.5281/zenodo.1442513, mixed by epic-choir,
+  https://github.com/thepok/epic-choir. Both are under Creative Commons
+  Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. The notes were
+  cut, shortened, made mono, leveled and compressed.
+- The sung voice (audio/chiaki, audio/chiakiwin): Vocal: CHiAKi (DiffSinger),
+  under the terms at https://chiaki.ch/character/chiaki.
+- The constellation lines and star positions come from d3-celestial by Olaf
+  Frohn, under the BSD 3-Clause License; see licenses/d3-celestial.txt.
